@@ -66,5 +66,5 @@ h1, h2, h3{
 }
 
 .menu a:hover {
-    border-bottom-color: var(--tinta)
+    border-bottom-color: var(--tinta);
 }
